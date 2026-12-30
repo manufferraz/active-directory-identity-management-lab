@@ -1,0 +1,10 @@
+﻿"Name","SamAccountName","Enabled","Department","Groups"
+"BuiltInAccount01","BuiltInAccount01","True",,"Group Policy Creator Owners; Domain Admins; Enterprise Admins; Schema Admins; BuiltInAccount01s"
+"BuiltInAccount02","BuiltInAccount02","False",,"BuiltInAccount02s"
+"BuiltInAccount03","BuiltInAccount03","False",,"Denied RODC Password Replication Group"
+"User01","user01","True",,"GG_Finance_Users"
+"User02","user02","True",,"GG_Finance_Users"
+"User03","user03","True",,"GG_IT_Users"
+"User04","user04","False",,""
+
+

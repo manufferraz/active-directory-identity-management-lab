@@ -1,0 +1,13 @@
+﻿"Name","DistinguishedName"
+"Domain Controllers","OU=Domain Controllers,DC=example,DC=test"
+"Company","OU=Company,DC=example,DC=test"
+"Users","OU=Users,OU=Company,DC=example,DC=test"
+"Groups","OU=Groups,OU=Company,DC=example,DC=test"
+"Workstations","OU=Workstations,OU=Company,DC=example,DC=test"
+"Servers","OU=Servers,OU=Company,DC=example,DC=test"
+"Finance","OU=Finance,OU=Users,OU=Company,DC=example,DC=test"
+"HR","OU=HR,OU=Users,OU=Company,DC=example,DC=test"
+"IT","OU=IT,OU=Users,OU=Company,DC=example,DC=test"
+"Sales","OU=Sales,OU=Users,OU=Company,DC=example,DC=test"
+
+
